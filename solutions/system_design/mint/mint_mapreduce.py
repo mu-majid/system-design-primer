@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 
+import utils.session
 from mrjob.job import MRJob
 
 
